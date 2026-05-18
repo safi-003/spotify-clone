@@ -25,10 +25,11 @@ export const songs = {
 export const playlists = {
   1: { id: 1, name: "Liked Songs", songIds: [101,102,103,104,105,106] },
   2: { id: 2, name: "Workout Mix", songIds: [109,110,103,105] },
-  3: { id: 3, name: "Late Night Drive", songIds: [115,116,117,118] },
+  3: { id: 3, name: "Late Night Drive Songs Collection Playlist", songIds: [115,116,117,118] },
   4: { id: 4, name: "Chill Vibes", songIds: [106,107,111,112] },
   5: { id: 5, name: "Sad Hours", songIds: [112,114,118,120] },
-  6: { id: 6, name: "Pop Essentials", songIds: [101,103,104,108,111] }
+  6: { id: 6, name: "Pop Essentials", songIds: [101,103,104,108,111] },
+
 };
 
 export const recentPlaylist = {
