@@ -4,3 +4,119 @@
 @theme{
     --font-title : "Open Sans", sans-serif;
 }
+
+
+.right-slider{
+    appearance: none;
+    width: 100px;
+    cursor: pointer;
+
+}
+
+.center-slider{
+
+    appearance: none;
+    cursor: pointer;
+    width: 300px 
+    
+    
+}   
+
+
+/* STYLING FOR MUSIC TRACK SLIDER - FIREFOX*/
+.center-slider:hover::-moz-range-thumb {
+
+    width: 12px;
+    height: 12px;
+    border-radius: 100%;
+   background: gainsboro;
+}
+
+
+/* STYLING FOR VOLUME SLIDER - FIREFOX */
+
+.right-slider:hover::-moz-range-thumb {
+
+    width: 9px;
+    height: 9px;
+    border-radius: 100%;
+   background: white;
+}
+
+.right-slider::-moz-range-thumb, .center-slider::-moz-range-thumb{
+
+    width: 0;
+    height: 0;
+}
+
+.right-slider::-moz-range-track, .center-slider::-moz-range-track{
+
+    background-color: gray;
+
+}
+
+
+.right-slider::-moz-range-progress, .center-slider::-moz-range-progress{
+
+    background-color: green;
+
+}
+
+
+/* Hiding the horizontal scrollbar visible when scrolling through playlists */
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/*  This styling is for FIREFOX since it does not use WEBKIT, instead it uses GECKO */
+.hide-scrollbar {
+        /* The below commented one is for Internet Explorer API  */
+    /* -ms-overflow-style: none;   */
+    scrollbar-width: none;
+}
+
+
+
+
+/* ========================= */
+/* WEBKIT BROWSERS */
+/* Chrome, Safari, Edge */
+/* ========================= */
+
+
+/* TRACK */
+.right-slider::-webkit-slider-runnable-track, .center-slider::-webkit-slider-runnable-track {
+
+    height: 4px;
+
+    background: gray;
+
+    border-radius: 9999px;
+}
+
+
+/* THUMB DEFAULT HIDDEN */
+.right-slider::-webkit-slider-thumb, .center-slider::-webkit-slider-thumb {
+
+    -webkit-appearance: none;
+    appearance: none;
+
+    width: 0;
+    height: 0;
+
+    border-radius: 100%;
+
+    background: white;
+
+    margin-top: -2px;
+}
+
+
+/* THUMB ON HOVER */
+.right-slider:hover::-webkit-slider-thumb, .center-slider:hover::-webkit-slider-thumb {
+
+    width: 9px;
+    height: 9px;
+}
+
+

@@ -1,3 +1,6 @@
+
+
+
 export const songs = {
   101: { id: 101, title: "Blinding Lights", artist: "The Weeknd", album: "After Hours", duration: "3:20" },
   102: { id: 102, title: "Starboy", artist: "The Weeknd", album: "Starboy", duration: "3:50" },
@@ -18,7 +21,8 @@ export const songs = {
   117: { id: 117, title: "Sweater Weather", artist: "The Neighbourhood", album: "I Love You.", duration: "4:00" },
   118: { id: 118, title: "After Dark", artist: "Mr.Kitty", album: "Time", duration: "4:17" },
   119: { id: 119, title: "Sunflower", artist: "Post Malone", album: "Hollywood's Bleeding", duration: "2:38" },
-  120: { id: 120, title: "Until I Found You", artist: "Stephen Sanchez", album: "Easy On My Eyes", duration: "2:57" }
+  120: { id: 120, title: "Until I Found You", artist: "Stephen Sanchez", album: "Easy On My Eyes", duration: "2:57" },
+  121: { id: 121, title: "Dracula - JENNIE Remix", artist: "Tame Impala, JENNIE", album: "Easy On My Eyes", duration: "2:57", cardColor: "#6D8EA0" }
 };
 
 
@@ -38,7 +42,117 @@ export const recentPlaylist = {
 };
 
 export const currentPlayback = {
-  songId: 118,
+  songId: 121,
   playlistId: 3,
   source: "playlist"
 };
+
+export const PlaylistCovers = import.meta.glob("../Assets/cover_imgs/*", {eager: true})
+
+export const artistGroups = [
+
+"Arijit Singh, Pritam, Sachin-Jigar and more",
+"Shreya Ghoshal, Vishal-Shekhar, Armaan Malik and more",
+"Anirudh Ravichander, Sid Sriram, Santhosh Narayanan and more",
+"Yuvan Shankar Raja, Dhee, GV Prakash and more",
+"Taylor Swift, Olivia Rodrigo, Sabrina Carpenter and more",
+"The Weeknd, Post Malone, Drake and more",
+"Dua Lipa, Ava Max, Zara Larsson and more",
+"Ed Sheeran, Lewis Capaldi, James Arthur and more",
+
+"Imagine Dragons, OneRepublic, Coldplay and more",
+"Arctic Monkeys, The Neighbourhood, Tame Impala and more",
+"Linkin Park, Green Day, Fall Out Boy and more",
+"Twenty One Pilots, Panic! At The Disco, AJR and more",
+"Aatif Aslam, KK, Shankar-Ehsaan-Loy, Pritam",
+"Himesh Reshammiya, A.R.Rahman, Javed Ali",
+"Sukhwinder Singh, Shaan, Ankit Tiwari",
+"Yo Yo Honey Singh, Wajid, Neeraj Shridhar",
+"Amaal Malik, Mikha Singh, Benny Dayal",
+
+// "Bad Bunny, Karol G, Rauw Alejandro and more",
+// "J Balvin, ROSALÍA, Ozuna and more",
+"BTS, Jung Kook, BLACKPINK and more",
+"Stray Kids, NewJeans, SEVENTEEN and more",
+
+"Atif Aslam, Rahat Fateh Ali Khan, Ali Zafar and more",
+"Abida Parveen, Asim Azhar, Young Stunners and more",
+"Alan Walker, Martin Garrix, Marshmello and more",
+"Kygo, Avicii, Zedd and more",
+"Lady Gaga, Bruno Mars, ROSE",
+"Adele, Billie Eilish, Sabrina Carpenter",
+
+"Billie Eilish, Lana Del Rey, Lorde and more",
+"Halsey, Melanie Martinez, Conan Gray and more",
+"Khalid, Frank Ocean, Daniel Caesar and more",
+"SZA, Summer Walker, Jhené Aiko and more",
+
+// "Ilaiyaraaja, SP Balasubrahmanyam, KJ Yesudas and more",
+// "Harris Jayaraj, Haricharan, Chinmayi and more",
+// "A R Rahman, Hariharan, Shankar Mahadevan and more",
+// "Vidyasagar, Unni Menon, Sujatha and more",
+
+// "Sid Sriram, Pradeep Kumar, Sean Roldan and more",
+// "Vijay Prakash, Shweta Mohan, Bombay Jayashri and more",
+// "Yo Yo Honey Singh, Badshah, Raftaar and more",
+// "Divine, KR$NA, Seedhe Maut and more",
+
+// "AP Dhillon, Shinda Kahlon, Gurinder Gill and more",
+// "Diljit Dosanjh, Karan Aujla, Shubh and more",
+// "Sonu Nigam, KK, Shaan and more",
+// "Neha Kakkar, Sunidhi Chauhan, Asees Kaur and more",
+
+"Bruno Mars, Anderson .Paak, Silk Sonic and more",
+"Justin Bieber, Shawn Mendes, Charlie Puth and more",
+"Daft Punk, Justice, Porter Robinson and more",
+"Glass Animals, Cage The Elephant, Foster The People and more"
+
+];
+
+export const generateRandomNum = (size) => {
+
+  let number = Math.floor(Math.random() * size)
+
+  // console.log(number)
+
+  return number
+}
+
+export const contentRails =  [
+
+  {
+    "top" : "Made For",
+    "bottom" : "You"
+  },
+
+  {
+    "top" : "Nonstop music based on your favourite songs and artists.",
+    "bottom" : "Recommend Stations"
+  },
+
+
+  {
+    "bottom" : "Recents"
+  },
+
+
+  {
+    "bottom" : "Popular Radio"
+  },
+
+
+  {
+    "bottom" : "Your top mixes"
+  },
+
+]
+
+
+export const shuffleArray = (array) => {
+
+
+    array.sort(() => Math.random() - 0.5)
+
+    return array;
+
+}
