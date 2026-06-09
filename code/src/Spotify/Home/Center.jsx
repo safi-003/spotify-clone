@@ -236,7 +236,7 @@ export function Center(){
 
 return(
 
-<div className="bg-[#1C1D21] text-white">
+<div className={`bg-[#1C1D21] text-white overflow-y-auto h-full`} >
 
     {dynamicRails?.map((rail, rIndex) => {
 
@@ -336,7 +336,7 @@ return(
 
 
                     {/*  Actual PARENT CONTAINER containing all the PLAYLISTS CONTAINERS rendered inside the CONTENT RAIL CONTAINER */}
-                    <div className="flex gap-2 md:gap-4 overflow-x-auto py-2 hide-scrollbar"
+                    <div className="flex gap-2 md:gap-4 overflow-x-auto py-2"
                           ref={(e) => scrollRef.current[rIndex] = e}>
       
                     

@@ -63,7 +63,7 @@
 }
 
 
-/* Hiding the horizontal scrollbar visible when scrolling through playlists */
+/* Hiding the horizontal SCROLLBAR visible when scrolling through playlists */
 .hide-scrollbar::-webkit-scrollbar {
     display: none;
 }

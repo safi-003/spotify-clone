@@ -7,7 +7,7 @@ export function MobilePlaylists(){
 
     return(
 
-        <div className="lg:hidden p-3 bg-black w-20 h-screen">
+        <div className="lg:hidden p-3 w-20 h-screen">
 
               {/* render only the recent playlists  */}
                 <div className="">

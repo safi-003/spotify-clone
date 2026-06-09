@@ -13,7 +13,7 @@ console.log("In web")
 
 return(
 
-    <div className="hidden lg:block p-3 bg-black w-60 h-screen">
+    <div className="hidden lg:block p-3 w-60 h-screen hide-scrollbar">
     
 
     {/* render only the recent playlists  */}

@@ -5,10 +5,10 @@ export function Left(){
 
     return(
 
-        <div>
+        <div className="bg-[#1C1D21]">
 
             <WebPlaylists />
-            <MobilePlaylists />
+            {/* <MobilePlaylists /> */}
 
         </div>
     )
